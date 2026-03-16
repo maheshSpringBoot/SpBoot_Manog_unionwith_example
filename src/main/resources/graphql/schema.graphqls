@@ -1,0 +1,4 @@
+type Query {
+    # Fetches unique file formats/types combined from both collections
+    getCombinedFirmFormats(firmCode: String!): [String]
+}
